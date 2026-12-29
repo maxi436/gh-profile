@@ -7,34 +7,23 @@
     <!-- Basis-Stylesheet (unverändert) -->
     <link rel="stylesheet" href="/styles.css">
     <!-- Spezifische Dashboard-Styles -->
-    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="gh-profile.css">
 </head>
 <body>
-    <nav aria-label="Hauptnavigation">
-        <ul>
-            <li>
-                <span class="nav-title">GitHub Dashboard</span>
-            </li>
-            <li class="right">
-                <a class="navbutton" href="/">Back</a>
-            </li>
-        </ul>
-    </nav>
-
     <main>
         <section class="dashboard-section">
-            <h1>Dashboard</h1>
+            <h1>GitHub-Profile</h1>
 
             <form class="search-bar" onsubmit="event.preventDefault(); load();">
                 <div class="input-group">
                     <label for="username" class="sr-only">GitHub Benutzername</label>
-                    <input 
-                        type="text" 
-                        id="username" 
-                        name="username" 
-                        value="maxi436" 
-                        placeholder="GitHub-Username..." 
-                        autocomplete="off" 
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        value="maxi436"
+                        placeholder="GitHub-Username..."
+                        autocomplete="off"
                         required
                     >
                 </div>
